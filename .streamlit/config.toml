@@ -1,0 +1,28 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"
+
+[theme]
+base = "dark"
+primaryColor = "#ff7d6e"
+backgroundColor = "#150a11"
+secondaryBackgroundColor = "#241520"
+textColor = "#fdf0ec"
+linkColor = "#ffab9e"
+borderColor = "#4a2f40"
+baseRadius = "full"
+dataframeBorderColor = "#4a2f40"
+dataframeHeaderBackgroundColor = "#241520"
+font = "Mona Sans, sans-serif"
+headingFont = "Mona Sans, sans-serif"
+
+[[theme.fontFaces]]
+family = "Mona Sans"
+url = "app/static/mona-sans.woff2"
+weight = "200 900"
